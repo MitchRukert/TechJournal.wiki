@@ -5,3 +5,4 @@ Guide to joining a linux machine to a windows active directory login system. Thi
 [realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local realm list]
 [realm join --user=mitchell.rukert-adm@mitchell.local mitchell.local realm list]
 3. This should allow for the domain logon to be accessed through the linux machine. 
+4. if this fails make sure the machines are on the same timezone. 
